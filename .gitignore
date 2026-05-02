@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.log
+nifty_data/
+nifty_cache/
+nifty200_data/
+*.csv
+output.txt
+stock_mcp_server.log
+
+# Windows/Mac junk
+nul
+*.stackdump
+
+# Node/JS (unrelated files in repo)
+node_modules/
+*.js
